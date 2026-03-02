@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "453120544294",
+    "project_id": "homeservice2-76ca7",
+    "storage_bucket": "homeservice2-76ca7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453120544294:android:270c1cb9670c188b2de0e7",
+        "android_client_info": {
+          "package_name": "com.example.homeservice2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "453120544294-t9j3av9a9efivdcomrtp3udqj45kqg82.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbgWp9mKrWvrju0Kpek4ngAsuYCxCiogU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "453120544294-t9j3av9a9efivdcomrtp3udqj45kqg82.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453120544294:android:60e90072f352dfe72de0e7",
+        "android_client_info": {
+          "package_name": "homeservice_2.o"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "453120544294-h2c0agbakuvjc4j2vh628i7imddb29tj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "homeservice_2.o",
+            "certificate_hash": "30383901487203755616784de76ad5122928fc33"
+          }
+        },
+        {
+          "client_id": "453120544294-t9j3av9a9efivdcomrtp3udqj45kqg82.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbgWp9mKrWvrju0Kpek4ngAsuYCxCiogU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "453120544294-t9j3av9a9efivdcomrtp3udqj45kqg82.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
